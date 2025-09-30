@@ -1,0 +1,21 @@
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos temporários
+*.tmp
+*.log
+*.bak
+
+# Arquivos de teste
+test_*.html
+list_*.html
+
+# Node modules (caso adicione no futuro)
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
